@@ -1,0 +1,14 @@
+{
+  "name": "shaker-large",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "hit_rr1": "LShaker_Hit_rr1_Mid.wav",
+    "hit_rr2": "LShaker_Hit_rr2_Mid.wav",
+    "shake1d_rr2": "LShaker_Shake1D_rr2_Mid.wav",
+    "shake1d_rr3": "LShaker_Shake1D_rr3_Mid.wav",
+    "shake1u_rr1": "LShaker_Shake1U_rr1_Mid.wav",
+    "shake1u_rr4": "LShaker_Shake1U_rr4_Mid.wav"
+  }
+}
